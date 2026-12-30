@@ -1,44 +1,24 @@
-### Hi there 👋
-<h3 align='center'>Welcome to my page!</h3>
-</br> 
-<p align='center'>
-I'm Pranjal Paira, aspiring Machine Learning engineer from <b>Jamshedpur, India</b>, currently studying Data Science and Engineering from Manipal Univeristy Jaipur and BS in Data Science and Application from IIT Madras.</p>
-<p align='center'>
-  I also develop ML based applications.
-</p>
-<h2> 💫 About Me: </h2>
-Ask me about Python, C++, ML/DL.<br>I'm Currently Learning Graph Networks and MLOps.<br>
+# Pranjal Paira
 
+Backend, platform, and Applied AI engineer at Mercedes-Benz R&D India. I build distributed backend services, internal AI tools, and cloud infrastructure on AWS and Kubernetes.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-paira-3979311a9/) 
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/pranjal_ken32) 
+## Featured Projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)   
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) 
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white)
-![Springboot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+- **[CourierMQ](https://github.com/pranjalken32/CourierMQ)** — Webhook delivery engine built with Java 21, Spring Boot 3, Apache Kafka (KRaft), Redis, and MongoDB. Handles HMAC-SHA256 signing, per-endpoint rate limits, exponential backoff, one-click dead-letter replay, and Prometheus/Grafana metrics.
+- **[TokenShield](https://github.com/pranjalken32/tokenshield)** — Self-hosted OpenAI-compatible LLM gateway built with FastAPI, Redis, and Ollama. Includes PII redaction, prompt-injection filtering, semantic caching, complexity-based routing, and a held-out evaluation suite with regression tests.
 
+## What I Work With
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=pranjalken32&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=pranjalken32&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pranjalken32&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- **Languages:** Java, Python, SQL, C++
+- **Backend & Data:** Spring Boot, FastAPI, Apache Kafka, RabbitMQ, Redis, PostgreSQL (`pgvector`), MongoDB
+- **AI & ML:** Amazon Bedrock, LLM-RAG, Ollama, Prompt Engineering, Eval Harnesses
+- **Cloud & DevOps:** AWS (EKS, ECS Fargate, RDS, Lambda), Kubernetes, Karpenter, Terraform, Argo CD, Docker, Datadog, Prometheus, Grafana
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=pranjalken32&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Writing & Research
 
----
-[![](https://visitcount.itsvg.in/api?id=pranjalken32&icon=0&color=0)](https://visitcount.itsvg.in)
+- Published two peer-reviewed ML papers (Springer and IEEE) and co-authored an Indian patent on real-time sign-language translation.
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/pranjal-paira-3979311a9/)
+- [Email](mailto:pranjal.ken32@gmail.com)
